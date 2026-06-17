@@ -1,0 +1,670 @@
+---
+title: "Milestones of Immersive Journalism"
+subtitle: "Analysis of the Evolution of Narrative Forms, Opportunities, and Market Challenges"
+author: "Stanisław M. Stanuch, UKEN"
+date: "2026.06.19"
+
+format:
+  revealjs:
+    theme: night
+    slide-number: true
+    show-slide-number: all
+    progress: true
+    controls: true
+    history: true
+    transition: fade
+    background-transition: fade
+    incremental: false
+    toc: true
+    toc-title: "Presentation outline"
+    toc-depth: 1
+    logo: "cropped-Logo-vert-small-113x96.png"
+    footer: "Immersive journalism — evolution, opportunities, challenges"
+    chalkboard: false
+    highlight-style: github
+    code-fold: false
+    fig-align: center
+    smaller: false
+    scrollable: false
+    css: custom.css
+    self-contained: true
+
+  pdf:
+    documentclass: scrartcl
+
+execute:
+  echo: false
+  warning: false
+
+bibliography: references.bib
+lang: en
+---
+
+
+# Introduction {background-image="images/person_with_gogle.png" background-size="cover" background-position="center" background-repeat="no-repeat"}
+
+## What is immersive journalism?
+
+::: {.columns}
+::: {.column width="55%"}
+
+> „A form of journalism that allows the audience to gain **first-person experiences** of the events or situations described in news stories."
+
+— Nonny de la Peña, *Presence*, MIT Press, 2010
+
+:::
+::: {.column width="45%"}
+
+**Key concepts**
+
+- **Presence** — the psychological sense of “being there”
+- **Empathy machine** — VR as a tool of empathy
+- The viewer as a **witness**, not just a recipient
+- Reconstruction based on **authentic source material**
+
+:::
+:::
+
+::: {.notes}
+We begin with a definition that is now more than fifteen years old, yet still remains the most precise description of the essence of the genre. Nonny de la Peña published it in 2010 in the MIT Press journal “Presence” — before the first immersive project had even been created. The key phrase here is “first person”: in immersive journalism we are not outside recipients of a report, but placed inside the event. Two concepts are worth remembering: “presence” — the psychological state of feeling physically present in a virtual environment — and “empathy machine” — a metaphor used by researchers and practitioners to describe VR’s ability to evoke stronger empathy than traditional media. 
+:::
+
+---
+
+## Why is this topic relevant in 2026?
+
+
+- AI is **commoditizing** text, video, and audio — formats that are difficult to simplify are gaining value
+- Reuters Institute 2026: publishers are betting on **“beyond the article”** — video (+79%), audio (+71%), and “liquid content”
+- Pressure for content **that cannot be summarized in three bullet points by a chatbot** (Martin Schori, Aftonbladet)
+- Immersive journalism as an answer to the question of **distinctiveness and depth**
+- The **iStream project (Project no. 2024-1-PL01-KA220-HED-000254186)** — institutionalizing education, conference on 19 June 2026
+
+
+::: {.notes}
+Why is it worth talking about immersive journalism precisely now, in 2026? The answer lies in the context we are all observing: generative AI has made it possible to produce texts, graphics, and even video automatically within seconds. In its *Trends and Predictions 2026* report, the Reuters Institute shows clearly that publishers are looking for formats that are difficult to reduce — 79% of them plan to invest in video and 71% in audio. A crucial remark by Martin Schori from *Aftonbladet* states directly that “the answer to AI scraping is journalism that cannot be summarized in three bullet points.” Because of its experiential nature, immersive journalism fits that criterion exceptionally well. 
+:::
+
+# Milestone I: The Birth of the Genre (2010–2012) {background-image="images/hunger_in_LA.png" background-size="cover" background-position="center" background-repeat="no-repeat"}
+
+## Nonny de la Peña and *Hunger in Los Angeles* (2012)
+
+::: {.columns}
+::: {.column width="60%"}
+
+**Context and origins**
+
+- 2010: The article “Immersive Journalism” in *Presence* (MIT Press) — the first definition
+- MXR Lab, University of Southern California
+- Basis: an **authentic audio recording** from a food line for unhoused people in Los Angeles
+- A man falls into a **diabetic coma** while waiting in line
+- The viewer stands next to him — as a witness
+
+:::
+::: {.column width="40%"}
+
+**Premiere: Sundance 2012**
+
+🏆 The first VR film in the history of the Sundance Film Festival
+
+> Student **Palmer Luckey** helped build the VR setup — he later became the creator of Oculus Rift
+
+:::
+:::
+
+::: {.notes}
+This is the zero point of immersive journalism. *Hunger in Los Angeles*, shown in 2012 at the Sundance Film Festival, was the first presentation of such a work at a major film festival. Nonny de la Peña based the project on a real audio recording from a food line for unhoused people. Wearing a VR headset, the viewer stands literally next to a man who falls into a diabetic coma and watches the chaotic rescue effort. It is worth recalling a historical anecdote here: the VR setup used during the presentation was assembled with the help of a student named Palmer Luckey — the same person who later created Oculus Rift and sold it to Facebook for two billion dollars. The project inspired de la Peña to found Emblematic Group and became the template for all later VR work in journalism.
+:::
+
+# *Hunger in LA* {.empty background-color="#000000"}
+
+<iframe
+  width="960"
+  height="540"
+  src="https://www.youtube.com/embed/SSLG8auUZKc?si=IS8gx4QNOS1di21Y"
+  title="YouTube video"
+  allowfullscreen
+  style="border:0;">
+</iframe>
+[Hunger in LA](https://www.youtube.com/embed/SSLG8auUZKc?si=IS8gx4QNOS1di21Y")
+
+
+## The significance of *Hunger in LA* for the genre
+
+**Three principles that still endure today:**
+
+::: {.columns}
+::: {.column width="33%"}
+**🎙️ Principle of authenticity**
+
+Reconstruction based on verifiable source materials: audio recording and photographic documentation
+:::
+::: {.column width="33%"}
+**🥽 Principle of presence**
+
+A true VR setup (not a film), full walk-around — the viewer moves through the space of the event
+:::
+::: {.column width="33%"}
+**📰 Principle of mediation**
+
+Not staging, not fiction — a reconstruction of an actual event as a journalistic method
+:::
+:::
+
+::: {.notes}
+De la Peña established three principles that still govern immersive journalism today and distinguish it from VR documentaries or games. First, authenticity: every scene must be based on verifiable source material. Nothing can be invented. Second, presence: the aim is full walk-around VR, where the viewer physically moves through the space of the event rather than merely watching it on a screen. Third, journalistic mediation: the project remains a form of reportage, not fiction. These three principles will become an important reference point when we move on to discuss ethical challenges. 
+:::
+
+## {background-image="images/zaatari_camp_jordan.jpg" background-size="cover" background-position="center" background-repeat="no-repeat"}
+
+<h1 style="color: black; font-size: 2.2em; font-weight: 700;">
+Milestone II: Humanitarian VR Diplomacy (2015)
+</h1>
+
+
+## *Clouds Over Sidra* — UN and UNICEF
+
+::: {.columns}
+::: {.column width="55%"}
+
+**Production**
+
+- Directed by: Gabo Arora and Chris Milk
+- 9-minute VR film, Zaatari camp (Jordan)
+- 84,000 residents, half of them children
+- Protagonist: 12-year-old Sidra, a Syrian refugee
+- Co-producers: UN Millennium Campaign, UNICEF, Samsung, Oculus
+
+:::
+::: {.column width="45%"}
+
+**Results**
+
+📍 WEF Davos, styczeń 2015  
+📍 70. Zgromadzenie Ogólne ONZ, wrzesień 2015
+
+> „Half the people who watched *Clouds Over Sidra* were in tears."  
+> — Gabo Arora
+
+💰 **Doubling fundraising effectiveness** for UNICEF after using VR in campaigns
+
+:::
+:::
+
+::: {.notes}
+The year 2015 was a turning point, when immersive journalism moved beyond festival laboratories and entered the realm of diplomacy. *Clouds Over Sidra* was the first VR film produced for the United Nations. It was shown in Davos during the World Economic Forum and later at the 70th Session of the UN General Assembly in New York. Diplomats and heads of state could put on headsets and spend nine minutes inside a refugee camp in Jordan. Gabo Arora, the project’s creator, recalled that half of the viewers cried. UNICEF later deployed the film in fundraising campaigns on the streets of European cities. Early organizational reports indicated that VR doubled the effectiveness of donations. This was the first empirical proof that VR could convert exposure into social action. 
+:::
+
+---
+
+## {background-image="images/displaced_new_york_times.png" background-size="cover" background-position="center" background-repeat="no-repeat"}
+
+## *The Displaced* — New York Times (2015)
+
+**The moment VR entered the media mainstream**
+
+::: {.columns}
+::: {.column width="50%"}
+
+**Project**
+
+- 10 minutes, 360°
+- The stories of three children: Oleg (Ukraine), Chuol (South Sudan), Hana (Syria)
+- Premiere: November 2015
+- Aplikacja NYT VR
+
+:::
+::: {.column width="50%"}
+
+**Scale and awards**
+
+📦 **>1,000,000** Google Cardboard viewers sent to subscribers
+
+🏆 Grand Prix Entertainment Lions, Cannes Lions 2016
+
+📱 The NYT VR app was downloaded more often than anything before it
+
+:::
+:::
+
+> It launched the **“Daily 360”** series — daily 360° stories from around the world
+
+::: {.notes}
+*Clouds Over Sidra* proved that VR can influence humanitarian decisions. *The Displaced* proved that a mass newsroom can distribute VR on the scale of millions of users. In November 2015, *The New York Times* sent more than one million inexpensive Google Cardboard viewers — literally in cardboard boxes — to its subscribers. Together with the NYT VR app, this was a breakthrough: suddenly VR was no longer an exclusive experience available only through expensive headsets at festivals, but something you could fold together from cardboard and watch at home. The project won the Grand Prix at Cannes Lions. It launched the *Daily 360* series, with daily 360-degree pieces covering current events. NYT later moved into AR in 2018 with its Olympic coverage, and by 2022 it was already exploring journalism in mixed-reality headsets. 
+:::
+
+# Milestone III: Narrative Maturity and the Hybrid Model (2016–2018) {background-color="#1a1a2e"}
+
+## *6×9* — The Guardian (2016)
+
+> A prison cell measuring 6 by 9 feet. **80,000–100,000** inmates in the US in solitary confinement for 23 hours a day.
+
+::: {.columns}
+::: {.column width="55%"}
+
+**Project**
+
+- Francesca Panetta + Lindsay Poulton, The Guardian
+- CGI in the Unity engine — interactive cell
+- Hotspots → voices of 6 men + 1 woman (1–8 years in isolation)
+- Psychological effects (blurred vision, hallucinations) based on psychiatric consultations
+- Shown at Tribeca — Robert De Niro watched it and discussed it on television
+
+:::
+::: {.column width="45%"}
+
+**The Guardian hybrid model**
+
+```
+VR (6×9)
+  ↓
+Emotional experience
+  ↓ 
+14 text articles
+  ↓
+Podcasts + photo galleries
+  ↓
+Full factual context
+```
+
+🏆 BIMA 2016 — jury award for innovation  
+🌍 50+ festivals worldwide
+
+:::
+:::
+
+::: {.notes}
+*6×9* is a project that established a model most serious newsrooms still rely on today: a hybrid model in which VR is the emotional point of entry, while text and multimedia provide factual grounding. Francesca Panetta — who after this project became the Guardian’s executive editor for VR — described it directly: VR is for experience, text is for understanding. That distinction is fundamental. The project won BIMA awards and was shown at more than fifty festivals. One telling anecdote: Robert De Niro watched it at the Tribeca Film Festival and later spoke about it publicly on television. This demonstrates the power of the medium — an actor accustomed to screen-based emotions was moved by the fact that he stood inside the cell and heard the voices of real people. The scheme shown on this slide — from VR through emotion to text and context — is a model worth recommending to newsrooms thinking about their own immersive projects. 
+:::
+
+---
+
+## Overview of milestones 2012–2018 {.smaller}
+
+| Year | Project | Newsroom | Breakthrough |
+|-----|---------|----------|---------|
+| 2012 | *Hunger in LA* | Emblematic Group | First VR film at Sundance; inauguration of the genre |
+| 2014–15 | *Project Syria* | WEF / Emblematic | Ethical template: CGI + authentic audio |
+| 2015 | *Clouds Over Sidra* | UN / UNICEF | VR in diplomacy; UNICEF fundraising doubled |
+| 2015 | *The Displaced* | New York Times | 1 million Cardboards; VR goes mainstream |
+| 2015–16 | *RecoVR: Mosul* | The Economist | VR as cultural heritage protection |
+| 2016 | *6×9* | The Guardian | Hybrid VR + text model; ethics of isolation |
+| 2017 | *Greenland Melting* | FRONTLINE / NOVA | Venice 2017; climate journalism in VR |
+| 2018 | AR Olympics | New York Times | NYT’s first AR project; shift toward mobile experiences |
+
+::: {.notes}
+This slide is a condensed roadmap that can be shown at a conference as a starting point for discussion. Several patterns are worth noting: each project on this list opened up a new field of application. *Hunger in LA* — the foundation. *Project Syria* — ethics. *Clouds Over Sidra* — diplomacy and empathy measured in money. *The Displaced* — distribution at scale. *RecoVR Mosul* — heritage and reconstruction. *6×9* — the hybrid model. *Greenland Melting* — science and climate. AR Olympics — mobility. Together they form an evolution that is not linear: each project explores a different dimension of the genre. This matters because immersive journalism is often discussed under the single label of “VR,” while this list shows that technology was the means, not the end. 
+:::
+
+
+# Evolution of narrative forms {background-color="#16213e"}
+
+## From VR to a spectrum of immersion
+
+::: {.columns}
+::: {.column width="50%"}
+
+**Technological continuum**
+
+```
+Long-form text
+        ↓
+Interactive multimedia
+        ↓
+360° video / photography
+        ↓
+VR (premium headsets)
+        ↓
+AR (smartphone / tablet)
+        ↓
+MR / XR (mixed reality)
+```
+
+:::
+::: {.column width="50%"}
+
+**The practical evolution of newsrooms**
+
+- **2012–2016**: VR as a festival experiment
+- **2015–2018**: VR in the mainstream (NYT, Guardian, BBC)
+- **2018–2022**: Shift toward mobile AR — lower cost, broader reach
+- **2022–2026**: Hybridization + generative AI + XR
+- **2026**: “Liquid content” — adaptive and personalized content (Reuters Institute)
+
+:::
+:::
+
+::: {.notes}
+Before we move to the barriers, it is important to understand that immersive journalism is not simply VR, but a spectrum. At one end we have immersive long-form text — the New York Times’ *Snow Fall* from 2012 is also a form of immersion, even without headsets. At the other end, we have full mixed reality, where digital elements are layered onto the physical world. In its 2026 report, the Reuters Institute introduces the concept of liquid content — fluid content that adapts in real time to the audience’s context. This is the direction journalism broadly understood is heading: not a fixed article, but a narrative environment adapting itself to the user. It is also worth noting the practical shift: since 2018, many newsrooms have moved away from costly VR — premium headsets and specialized platforms — toward smartphone-based AR, which is cheaper and accessible on devices people already have. This is not only a technological shift, but a strategic one. 
+:::
+
+---
+
+## Narrative models: from witness to actor
+
+
+
+**1. Witness model** — *Hunger in LA*, *Clouds Over Sidra*
+  : The viewer observes the event from a first-person perspective; minimal influence on the narrative
+
+**2. Environmental immersion model** — *6×9*
+  : The viewer is immersed in the environment; interaction with objects triggers fragments of the narrative
+
+**3. Reconstruction model** — *RecoVR: Mosul*, *Project Syria*
+  : CGI + authentic materials; reconstruction of inaccessible reality (destroyed or dangerous)
+
+**4. Data and science model** — *Greenland Melting*
+  : Immersive visualization of scientific data (NASA, IPCC); the journalist as mediator between science and the viewer
+
+**5. Liquid/adaptive model** — BBC personalized bulletins, Scroll India
+  : Content adapting to the user’s context and preferences; AI as co-producer of the narrative
+
+
+
+::: {.notes}
+I would like to propose a systematization that we do not find in precisely this form in the literature, but which emerges from the analysis of projects. We can distinguish five narrative models of immersive journalism. The witness model — the oldest and purest: you are at the site of the event and you look. The environmental immersion model — you are in a space, able to move and touch objects. The reconstruction model — we recreate something that can no longer be seen in its original form: a destroyed museum in Mosul, a street in Aleppo under shelling. The data and science model — immersion into the invisible: melting glaciers, molecular structures, NASA climate data transformed into a VR environment. And finally the liquid/adaptive model — the newest and perhaps the most important from the perspective of the future: content that adjusts itself to the user. This is no longer a single work, but a narrative environment. That is the direction the Reuters Institute describes as “beyond the article.” 
+:::
+
+# Barriers to development and market challenges {background-color="#0f3460"}
+
+## Barrier 1: Monetization — the unresolved core problem {.smaller}
+
+::: {.callout-warning}
+## Reuters Institute on the finances of VR in journalism
+„Monetisation remains the central, unresolved challenge of news VR.  
+No newsroom has developed a successful subscription or advertising model for this format."
+:::
+
+::: {.columns}
+::: {.column width="55%"}
+
+**Why is it so difficult?**
+
+- Immersive content has a **low consumption frequency** (not daily like text)
+- There are no standard **engagement metrics** (how should time in VR be measured?)
+- A click-based advertising model **does not fit** an immersive environment
+- Subscription: the **small installed base** of VR devices makes a premium offer difficult
+
+:::
+::: {.column width="45%"}
+
+**Attempts at solutions**
+
+- Funding support: Knight Foundation, UN grants
+- Corporate patronage (Samsung, Oculus / Meta)
+- **Events/installations** model — showcases at conferences
+- Selling rights to materials to newsrooms
+- ❌ No model has reached commercial scale
+
+:::
+:::
+
+::: {.notes}
+We now move to the section on barriers and market challenges — perhaps the most important from the practical perspective of newsrooms. The Reuters Institute is very clear in its reports: monetization lies at the core of the problem. All the projects we have discussed — *Hunger in LA*, *Clouds Over Sidra*, *The Displaced* — were financed by grants, technology corporations, or humanitarian organizations. No newsroom has created a format that can sustain itself through advertising revenue or subscriptions. Why? Above all because a click-and-impression advertising model does not fit an immersive environment. How do you measure the value of a minute spent in a virtual prison cell? How do you place advertising inside a VR experience without destroying its integrity? These questions still have no good answer. The only model that has found some application is the events and installations model — VR projects as parts of conferences, exhibitions, or fundraising campaigns. But this is not a scalable model for an everyday newsroom. 
+:::
+
+---
+
+## Barrier 2: Costs and production complexity
+
+**Comparison of production inputs**
+
+| Format | Production cost | Time | Skills |
+|--------|----------------|------|-------------|
+| Text article | 💲 | 1–3 days | Reporter, editor |
+| Podcast (30 min) | 💲💲 | 3–7 days | Reporter, audio editor |
+| Video (5 min, 2D) | 💲💲💲 | 1–2 weeks | Camera, editing, graphics |
+| 360° video | 💲💲💲💲 | 2–4 weeks | 360 camera, spatial editing, platform |
+| VR (CGI, walk-around) | 💲💲💲💲💲 | 3–12 months | 3D engine, photogrammetry, developer, UX |
+| Mobile AR | 💲💲💲 | 2–6 weeks | Mobile developer, 3D graphics |
+
+> As smartphone AR has developed, many newsrooms are shifting from costly VR projects to **cheaper AR experiences**, achieving broader reach with a lower budget.
+
+::: {.notes}
+The second problem is linked to the first: cost. The table you see is simplified, but it captures the proportions. VR with full CGI reconstruction, such as *Project Syria* or *6×9*, involves projects lasting from three to twelve months and requiring specialists who are not part of a standard newsroom: Unity or Unreal developers, 3D artists, photogrammetry specialists, UX engineers. These are professions that earn far more in technology companies than standard journalism rates. Moreover, production is not the only expense — the distribution platform is another cost. This explains the shift we have observed since 2018: newsrooms increasingly choose smartphone-based AR, because it relies on a device almost everyone already has. There is no need to buy headsets costing thousands. This shows that the industry is looking for a compromise between the quality of immersion and the accessibility of distribution.
+:::
+
+---
+
+## Barrier 3: Newsroom workflow
+
+::: {.columns}
+::: {.column width="50%"}
+
+**AP 2017: five organizational challenges**
+
+1. Standards and verification of immersive materials
+2. Integration with the daily **newsroom workflow**
+3. Technology implementation (hardware, software, cloud)
+4. New **skills and competencies** for journalists
+5. Adoption by **users** — device barriers
+
+:::
+::: {.column width="50%"}
+
+**Structural tension**
+
+```
+Daily newsroom:
+- speed > quality
+- text, infographics, video
+- familiar, optimized workflow
+
+Immersive production:
+- quality > speed
+- 3D, code, UX, testing
+- experimental workflow,
+  requires new roles
+```
+
+> “This is not an addition to the newsroom,  
+> but a **change in the model of work**”  
+> — Associated Press, 2017
+
+:::
+:::
+
+::: {.notes}
+Even if a newsroom has the budget and the necessary competencies, it still has to solve an organizational problem: how to integrate immersive production into a daily newsroom. Already in 2017, the Associated Press identified five challenges — and none of them was purely technical. Standards of verification, workflow, implementation, competencies, adoption. A daily newsroom operates according to the logic of speed: event → text → publication within hours. VR production follows the logic of quality: event → concept → script → 3D production → testing → publication within months. These two rhythms are difficult to reconcile. The Guardian solved this by creating a separate, specialized VR team. The NYT created an R&D lab. Most newsrooms do not have the resources for such solutions. Hence the model that is becoming widespread: one-off project collaborations with external studios such as Emblematic Group, rather than building in-house competencies. But that also means dependence on external suppliers and loss of control over the journalistic process. 
+:::
+
+---
+
+## Barrier 4: The ethics of immersion — “empathy machine” or “identity tourism”? {.smaller}
+
+::: {.callout-important}
+## The paradox of immersive journalism
+Its main **strength** — a sense of presence and a strong emotional response — is at the same time  
+its main **area of ethical risk**.
+:::
+
+
+- **False empathy**: does a few minutes in VR really build lasting empathy, or only a momentary emotional response?
+- **Identity tourism** (Nakamura, 1995 → VR): entering another person’s identity (refugee, prisoner) as a form of exploiting marginalized experience
+- **Voyeuristic tourism**: viewers as tourists in someone else’s trauma
+- **Emotional manipulation**: strong immersion → bypassing critical thinking → susceptibility to suggestion
+- **The CGI reconstruction problem**: where does documentation end and interpretation begin?
+- **Transparency of methods**: what is a recording, what is reconstruction, and what is staging?
+
+
+
+::: {.notes}
+This is the most difficult part of the presentation, because it touches on fundamental questions about the nature of journalism. VR journalism is sometimes called an empathy machine, but researchers increasingly question what that actually means. Scientific studies confirm that VR evokes stronger emotions — yes. But is strong emotion the same as empathy? Does spending a few minutes in a virtual refugee camp really change our attitudes, or does it only create the feeling that we have been witnesses? Lisa Nakamura coined the term *identity tourism* as early as 1995 in the context of the early internet — assuming avatars of different races or genders as a form of unreflective consumption of someone else’s identity. In VR, this problem returns with doubled force. A second ethical issue concerns CGI reconstruction. When de la Peña reconstructs a street in Aleppo, her interpretation of that street is embedded in the project. The viewer has no way of separating facts from the creator’s interpretation, because the environment is unified. This differs fundamentally from text, where the reader can assess the choice of words and perspective. Hence the demand for full transparency of methods: every immersive project should clearly state what is recording, what is reconstruction, and what is artistic interpretation. 
+:::
+
+---
+
+## Barrier 5: Audience scale and the platform problem
+
+::: {.columns}
+::: {.column width="55%"}
+
+**Ecosystem fragmentation**
+
+- Meta Quest vs. Apple Vision Pro vs. urządzenia Android
+- There is no single platform for distributing journalistic VR content
+- Each platform = a separate version of the project
+- YouTube 360° — the broadest reach, the lowest immersion quality
+- **VR social media** have not emerged as a primary news channel
+
+:::
+::: {.column width="45%"}
+
+**Market penetration data**
+
+- Premium VR headsets: still a **niche** consumer technology
+- AR/360° on smartphones: potentially billions of devices
+- Newsrooms: the premium dilemma (deep immersion, small audience) vs. mass (shallow immersion, broad reach)
+- BBC, NYT, Guardian: **gradually moving away** from expensive VR projects toward AR and interactive video
+
+:::
+:::
+
+::: {.notes}
+The fifth barrier is both distributive and technological. The VR device ecosystem remains extremely fragmented. Meta Quest and Apple Vision Pro use different formats, apps, and protocols. This means every project has to be produced in multiple versions. Meanwhile, the biggest distribution platform — YouTube 360° — offers broad reach but a very limited sense of presence, because it is still a flat-screen experience. Premium-class headsets — the ones that provide a full sense of presence — remain a niche consumer technology. This creates a fundamental editorial dilemma: should newsrooms invest in deep immersion for a small premium audience, or in shallower experiences for a broad audience on smartphones? Over the last several years, The Guardian, NYT, and BBC have gradually limited expensive VR projects and shifted investment toward mobile AR and interactive video. This is not the failure of the genre — it is the rationalization of strategy in response to the market. 
+:::
+
+# Immersive journalism in the age of AI (2024–2026) {background-color="#1a1a2e"}
+
+## A new market context: AI and distinctiveness
+
+::: {.columns}
+::: {.column width="60%"}
+
+**Reuters Institute, Trends & Predictions 2026:**
+
+> „Journalism's best response is to double down on the things that make us valuable and unique."  
+> — Taneth Evans, Head of Digital, Wall Street Journal (s. 15)
+
+> „The answer is probably to focus on journalism that can't easily be summarised in three bullet points."  
+> — Martin Schori, Head of AI, Aftonbladet (s. 15)
+
+:::
+::: {.column width="40%"}
+
+**Implications for immersive forms**
+
+- Immersive journalism is **by definition** impossible for AI to meaningfully summarize
+- Experience > information: the goal of immersion is **lived experience**, not only knowledge
+- The barbell effect: premium immersive work ↔ automated news
+- AI as a **co-producer** of immersive environments (3D generation, synthetic voices)
+
+:::
+:::
+
+::: {.notes}
+We now move into the most current context. In its *Trends and Predictions 2026* report, the Reuters Institute describes the barbell effect: at one pole, very expensive, distinctive human journalism; at the other, very cheap news automated by AI. The middle will be squeezed out. Because of its experiential nature, immersive journalism naturally belongs on the premium pole. You can summarize an article about war in three sentences, but you cannot summarize in three sentences the experience of standing in a refugee camp. That is the paradox: the same features that make VR costly and difficult to produce also make it resistant to AI. At the same time, AI is becoming a co-producer of immersive environments: 3D generation, AI-assisted photogrammetric reconstructions, synthetic voices. It is a double movement: AI and immersive journalism are both adversaries and allies. 
+
+:::
+
+---
+
+## Outlook: directions of evolution to 2030
+
+::: {.columns}
+::: {.column width="50%"}
+
+**Opportunities**
+
+✅ Generative AI lowers the cost of 3D production  
+✅ AR available on smartphones — mass reach  
+✅ Pressure for distinctiveness in the AI era favors immersion  
+✅ The iStream project (Erasmus+) — institutionalizing education  
+✅ Convergence of VR/AR/XR with data and personalization  
+✅ New applications: science, climate, cultural heritage  
+
+:::
+::: {.column width="50%"}
+
+**Threats**
+
+❌ Lack of a monetization model — still unresolved  
+❌ Platform concentration (Meta, Apple) — loss of editorial independence  
+❌ The ethical risk of immersion grows along with AI capabilities  
+❌ Skills: shortage of journalists with 3D/XR competencies  
+❌ Fatigue effect: overstimulation → audience desensitization  
+❌ AI regulations may also cover immersive reconstructions  
+
+:::
+:::
+
+::: {.notes}
+Allow me to synthesize the situation on this slide in the form of a balance sheet. On the opportunity side: lower production costs through generative AI, the ubiquity of smartphones with AR, and the pressure for distinctiveness as a strategic argument for investing in immersion. On the threat side: the lack of a monetization model — still the central unresolved question. Platform concentration is another issue: if Meta or Apple control VR distribution, newsrooms lose independence, much as they lost it to Facebook and Google in the previous decade. Then there is the fatigue effect: in a world saturated with digital stimuli, even immersion may stop working. And regulation: if the EU or other jurisdictions regulate generative AI in media content, immersive reconstructions may also fall under such regulations as synthetic content. The iStream project, carried out in part by UKEN Kraków within the Erasmus+ program, is a very important institutional response to the competency challenge — because if we do not educate journalists capable of working with 3D and XR tools, the pool of candidates will remain very narrow. 
+:::
+
+# Conclusions and recommendations {background-color="#0f3460"}
+
+## Six research theses {.smaller}
+
+::: {.incremental}
+
+**1.** The milestones of immersive journalism are not a chronology of technology, but an **evolution of narrative strategies** — from witness, through reconstruction, to adaptive environment.
+
+**2.** The hybrid model (VR as an emotional entry point + text as factual grounding) — popularized by The Guardian in 2016 — remains the **most durable production pattern**.
+
+**3.** The main barrier is not technology, but the **lack of a monetization model** and insufficient human resources with XR competencies.
+
+**4.** The pressure of generative AI paradoxically **strengthens the case** for investing in immersive forms as unsummarizable and distinctive.
+
+**5.** The ethics of immersion require **separate editorial standards** — current journalistic codes of ethics do not cover the specifics of CGI reconstruction and emotional manipulation through VR.
+
+**6.** The institutionalization of education (the iStream project) is a **necessary condition** for scaling immersive journalism beyond pilot projects.
+
+:::
+
+::: {.notes}
+Six theses to conclude — each of them could serve as a separate research topic or scholarly article. I want to emphasize especially the fourth thesis: the pressure of AI is paradoxically good news for immersive journalism. If chatbots commoditize text, audio, and video, newsrooms will look for formats that are difficult for AI to copy. First-person experience is by definition such a format. But this opportunity may be wasted if we do not solve the problem identified in thesis three — the lack of a monetization model — and thesis six — the shortage of educated journalists with XR competencies. That is why the iStream project matters so much. These theses should serve as a starting point for the discussion I invite us to open after the presentation. 
+:::
+
+---
+
+## Recommendations for newsrooms
+
+::: {.columns}
+::: {.column width="50%"}
+
+**Strategic**
+
+1. Adopt the **hybrid model** as a standard — VR/AR as the entry point, text/multimedia as the extension
+2. Build competencies **gradually**: start with 360° and mobile AR before investing in full VR
+3. Treat immersion as a **tool of distinctiveness** in the AI era, not as a technological experiment
+4. Seek funding models beyond advertising: **grants, sponsorships, events model**
+
+:::
+::: {.column width="50%"}
+
+**Ethical and editorial**
+
+5. Develop **internal standards** for verifying immersive materials (what is recorded, what is reconstructed)
+6. Apply the principle of **full transparency of methods** toward the audience
+7. Avoid emotional exploitation — measure the effects of immersion not only emotionally, but also cognitively
+8. Integrate education with programs such as **iStream**
+
+:::
+:::
+
+::: {.notes}
+I conclude with recommendations that can be treated as both research-oriented and practical. There are two groups: strategic and ethical. Newsrooms that want to enter immersive journalism without committing themselves to multi-month CGI projects should begin with 360-degree formats and mobile AR — accessible technologies, relatively low costs, and relatively broad reach. The Guardian hybrid model is tested and effective. Ethical standards are an urgent need: in Poland, there is still no Media Ethics Charter for immersive content. At the European level, the iStream project is working on competency frameworks — a good starting point. I end with this recommendation deliberately, because today’s conference summarizing the iStream project is exactly the place where these questions should be raised and discussed jointly by the academic and professional communities. 
+:::
+
+# Thank you for your attention {background-color="#16213e"}
+
+::: {.center}
+
+## Sources
+
+**Key sources for this presentation:**
+
+- Nonny de la Peña, *Immersive Journalism* (2010), *Presence*, MIT Press
+- Reuters Institute, *Journalism, Media, and Technology Trends and Predictions 2026*
+- Reuters Institute, *Virtual Reality Journalism*, University of Oxford
+- Associated Press, *Journalism and Virtual Reality* (2017)
+- Projekt iStream, Erasmus+ KA220-HED — UKEN Kraków, konferencja 19 czerwca 2026
+
+---
+
+**contact: stanislaw.stanuch@uken.krakow.pl**
+
+---
+*Presentation prepared in Quarto Reveal.js*  
+

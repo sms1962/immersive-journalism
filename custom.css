@@ -1,0 +1,210 @@
+/* =============================================
+   Dziennikarstwo Immersyjne — custom Reveal.js CSS
+   Motyw: night (ciemny), styl akademicki/konferencyjny
+   ============================================= */
+
+/* Typografia bazowa */
+.reveal {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 28px;
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  text-transform: none;
+  letter-spacing: -0.02em;
+}
+
+.reveal h1 {
+  font-size: 2.2em;
+  color: #e8d5b5;
+}
+
+.reveal h2 {
+  font-size: 1.6em;
+  color: #c9a84c;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.3);
+  padding-bottom: 0.2em;
+  margin-bottom: 0.6em;
+}
+
+.reveal h3 {
+  font-size: 1.2em;
+  color: #b8c8d8;
+}
+
+/* Callout boxes — mapowanie na Quarto/Reveal */
+.callout {
+  border-left: 4px solid #c9a84c;
+  background: rgba(201, 168, 76, 0.08);
+  padding: 0.8em 1.2em;
+  border-radius: 4px;
+  margin: 0.8em 0;
+  font-size: 0.88em;
+}
+
+.callout-warning {
+  border-left-color: #e8a040;
+  background: rgba(232, 160, 64, 0.08);
+}
+
+.callout-important {
+  border-left-color: #e05050;
+  background: rgba(224, 80, 80, 0.08);
+}
+
+.callout-note {
+  border-left-color: #4080c8;
+  background: rgba(64, 128, 200, 0.08);
+}
+
+.callout-title {
+  font-weight: bold;
+  color: #e8d5b5;
+  margin-bottom: 0.3em;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Tabele */
+.reveal table {
+  font-size: 0.72em;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reveal table th {
+  background: rgba(201, 168, 76, 0.2);
+  color: #e8d5b5;
+  padding: 0.5em 0.8em;
+  font-family: 'Arial Narrow', sans-serif;
+  text-align: left;
+}
+
+.reveal table td {
+  padding: 0.4em 0.8em;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  color: #c8c8c8;
+}
+
+.reveal table tr:nth-child(even) td {
+  background: rgba(255,255,255,0.03);
+}
+
+/* Blockquote — cytaty */
+.reveal blockquote {
+  background: rgba(201, 168, 76, 0.06);
+  border-left: 3px solid #c9a84c;
+  padding: 0.6em 1.2em;
+  font-style: italic;
+  color: #d8c8a0;
+  font-size: 0.92em;
+  margin: 0.8em 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Kod (monospace bloki) */
+.reveal pre code {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px;
+  font-size: 0.68em;
+  color: #a8d8a0;
+  padding: 0.6em;
+  line-height: 1.5;
+}
+
+.reveal code {
+  color: #c9a84c;
+  background: rgba(201, 168, 76, 0.1);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  font-size: 0.85em;
+}
+
+/* Listy */
+.reveal ul, .reveal ol {
+  font-size: 0.9em;
+  line-height: 1.7;
+  margin-left: 1.2em;
+}
+
+.reveal ul li {
+  margin-bottom: 0.3em;
+  color: #d0d0d0;
+}
+
+/* Kolumny */
+.columns {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+}
+
+.column {
+  flex: 1;
+}
+
+/* Incremental bullets */
+.reveal .incremental > * {
+  opacity: 0.3;
+}
+
+.reveal .incremental > .current-fragment {
+  opacity: 1;
+}
+
+/* Stopka i numer slajdu */
+.reveal .footer {
+  font-size: 0.55em;
+  color: rgba(255,255,255,0.35);
+}
+
+.reveal .slide-number {
+  font-size: 0.6em;
+  color: rgba(201, 168, 76, 0.6);
+}
+
+/* Tło sekcji tytułowych — gradient */
+section[data-background-color="#1a1a2e"],
+section[data-background-color="#16213e"],
+section[data-background-color="#0f3460"] {
+  text-align: center;
+}
+
+/* Center class */
+.center {
+  text-align: center;
+}
+
+/* Linia pozioma */
+hr {
+  border: none;
+  border-top: 1px solid rgba(201, 168, 76, 0.25);
+  margin: 1em 0;
+}
+
+/* Emoji jako ikony dekoracyjne */
+.reveal p > span:first-child,
+.reveal li > span:first-child {
+  font-style: normal;
+}
+
+/* Progress bar */
+.reveal .progress {
+  background: rgba(201, 168, 76, 0.2);
+}
+
+.reveal .progress span {
+  background: #c9a84c;
+}
+
+/* Controls */
+.reveal .controls .controls-arrow {
+  color: rgba(201, 168, 76, 0.6);
+}
+
+.reveal .controls .controls-arrow:hover {
+  color: #c9a84c;
+}

@@ -1,0 +1,14 @@
+# Quarto render output
+*_cache/
+*.html
+*.pdf
+*.docx
+
+# R / Positron / IDE
+.Rhistory
+.Rproj.user/
+.RData
+.Ruserdata
+
+# macOS
+.DS_Store
