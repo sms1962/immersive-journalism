@@ -1,111 +1,111 @@
-# Dziennikarstwo Immersyjne — Prezentacja Quarto Reveal.js
+# Immersive journalism — Quarto Reveal.js presentation
 
-## Zawartość pakietu
+## Package contents
 
 ```
-├── dziennikarstwo-immersyjne.qmd   ← główny plik prezentacji
-├── custom.css                      ← style Reveal.js (motyw "night")
-├── references.bib                  ← bibliografia BibTeX
-└── README.md                       ← ten plik
+├── immersive-journalism-quarto.qmd   ← main presentation file
+├── custom.css                         ← Reveal.js styles ("night" theme)
+├── references.bib                     ← BibTeX bibliography
+└── README.md                          ← this file
 ```
 
-## Wymagania
+## Requirements
 
 - **Quarto** ≥ 1.4 (https://quarto.org/docs/download/)
-- **R** + **RStudio** (zalecane) lub Quarto CLI
-- Połączenie z internetem przy pierwszym renderowaniu (Reveal.js pobierany z CDN)
+- **R** + **RStudio** (recommended) or Quarto CLI
+- Internet connection for the first render (Reveal.js is fetched from CDN)
 
-## Renderowanie w RStudio
+## Rendering in RStudio
 
-1. Otwórz plik `dziennikarstwo-immersyjne.qmd` w RStudio
-2. Kliknij przycisk **Render** (lub Ctrl+Shift+K)
-3. Prezentacja otworzy się automatycznie w przeglądarce
+1. Open `immersive-journalism-quarto.qmd` in RStudio
+2. Click the **Render** button (or press Ctrl+Shift+K)
+3. The presentation will open automatically in your browser
 
-## Renderowanie z linii poleceń (Quarto CLI)
+## Rendering from the command line (Quarto CLI)
 
 ```bash
-quarto render dziennikarstwo-immersyjne.qmd
+quarto render immersive-journalism-quarto.qmd
 ```
 
 Lub w trybie podglądu na żywo:
 
 ```bash
-quarto preview dziennikarstwo-immersyjne.qmd
+quarto preview immersive-journalism-quarto.qmd
 ```
 
-## Eksport do PDF (opcjonalnie)
+## Exporting to PDF (optional)
 
 ```bash
-quarto render dziennikarstwo-immersyjne.qmd --to revealjs
-# następnie w przeglądarce: dodaj ?print-pdf do URL, drukuj jako PDF
+quarto render immersive-journalism-quarto.qmd --to revealjs
+# then in your browser: add ?print-pdf to the URL, print as PDF
 ```
 
-Lub z użyciem chromium:
+Or using chromium:
 
 ```bash
-quarto render dziennikarstwo-immersyjne.qmd --to pdf
+quarto render immersive-journalism-quarto.qmd --to pdf
 ```
 
-## Nawigacja po prezentacji
+## Navigation
 
-| Klawisz | Akcja |
+| Key | Action |
 |---------|-------|
-| → lub Space | Następny slajd |
-| ← | Poprzedni slajd |
-| F | Pełny ekran |
-| S | Tryb prezentera (speaker notes) |
-| O | Widok przeglądowy (overview) |
-| B | Wygaszenie ekranu |
-| Esc | Wyjście z pełnego ekranu |
+| → or Space | Next slide |
+| ← | Previous slide |
+| F | Fullscreen |
+| S | Speaker view (speaker notes) |
+| O | Overview |
+| B | Blank screen |
+| Esc | Exit fullscreen |
 
-## Tryb prezentera
+## Speaker view
 
-Klawisz **S** otwiera okno prezentera z:
-- Podglądem bieżącego slajdu
-- Speaker notes do odczytania
-- Zegarem i timerem
-- Podglądem następnego slajdu
+The **S** key opens the speaker window with:
+- Current slide preview
+- Speaker notes
+- Clock and timer
+- Next slide preview
 
-## Personalizacja
+## Customization
 
-Aby zmienić motyw kolorystyczny, edytuj w nagłówku YAML:
+To change the color theme, edit the YAML header:
 ```yaml
 format:
   revealjs:
-    theme: night   # możliwe: night, dark, moon, black, sky, beige, simple, serif, solarized, blood, white
+    theme: night   # options: night, dark, moon, black, sky, beige, simple, serif, solarized, blood, white
 ```
 
-Aby dostosować style, edytuj plik `custom.css`.
+To tweak the styles, edit `custom.css`.
 
-## Struktura prezentacji (17 slajdów)
+## Presentation structure (17 slides)
 
-1. Slajd tytułowy (YAML)
-2. Spis treści (automatyczny)
-3. **Wprowadzenie** — definicja, aktualność tematu 2026
-4. **Kamień milowy I** — narodziny gatunku 2010–2012
-5. Hunger in Los Angeles (2012) — szczegóły
-6. Zasady gatunku de la Peñy
-7. **Kamień milowy II** — dyplomacja humanitarna 2015
+1. Title slide (YAML)
+2. Table of contents (automatic)
+3. **Introduction** — definition, relevance in 2026
+4. **Milestone I** — birth of the genre 2010–2012
+5. Hunger in Los Angeles (2012) — details
+6. De la Peña's genre principles
+7. **Milestone II** — humanitarian diplomacy 2015
 8. Clouds Over Sidra + The Displaced (NYT)
-9. **Kamień milowy III** — dojrzałość narracyjna 2016–2018
-10. 6×9 Guardian — model hybrydowy
-11. Przegląd porównawczy 2012–2018 (tabela)
-12. **Ewolucja form narracyjnych** — spektrum immersji
-13. Modele narracyjne: świadek → liquid
-14. **Bariery** — monetyzacja
-15. Bariery — koszty i workflow
-16. Bariery — etyka + skala odbioru
-17. **Dziennikarstwo immersyjne w erze AI 2024–2026**
-18. Perspektywy do 2030 — szanse i zagrożenia
-19. **Wnioski** — 6 tez badawczych
-20. Rekomendacje dla redakcji
-21. Podsumowanie (oś czasu)
-22. Slajd końcowy — źródła
+9. **Milestone III** — narrative maturity 2016–2018
+10. 6×9 Guardian — hybrid model
+11. Comparative review 2012–2018 (table)
+12. **Evolution of narrative forms** — the immersion spectrum
+13. Narrative models: witness → liquid
+14. **Barriers** — monetization
+15. Barriers — costs and workflow
+16. Barriers — ethics + audience scale
+17. **Immersive journalism in the AI era 2024–2026**
+18. Outlook for 2030 — opportunities and threats
+19. **Conclusions** — 6 research hypotheses
+20. Recommendations for newsrooms
+21. Summary (timeline)
+22. Closing slide — references
 
-## Źródła
+## Sources
 
-Prezentacja oparta na:
+Presentation based on:
 - Reuters Institute, *Trends and Predictions 2026*
 - Nonny de la Peña, *Immersive Journalism* (MIT Press, 2010)
 - Associated Press, *Journalism and Virtual Reality* (2017)
-- Projekt iStream, Erasmus+ KA220-HED
+- iStream Project, Erasmus+ KA220-HED
