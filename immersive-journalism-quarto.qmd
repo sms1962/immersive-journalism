@@ -665,6 +665,10 @@ I conclude with recommendations that can be treated as both research-oriented an
 
 **contact: stanislaw.stanuch@uken.krakow.pl**
 
+Source on Github: https://github.com/sms1962/immersive-journalism 
+
 ---
-*Presentation prepared in Quarto Reveal.js*  
+*Presentation prepared in Quarto Reveal.js* 
+
+
 
